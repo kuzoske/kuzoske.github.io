@@ -16,7 +16,7 @@ timezone: Asia/Kuala_Lumpur
 
 title: "Kuzoske's Cybersecurity Blog" # the main title
 
-tagline: "Security Engineer; Write-ups of Homelabbing, Red and Blue Teaming, Cloud & AI Security, and Security Studies. Tl;dr I love studying" # it will display as the subtitle
+tagline: "Security Engineer; Write-ups of Homelabbing, Red-Blue Teaming, Cloud & AI Security, and Security Studies." # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Write-ups of Homelabbing, Red and Blue team, Cloud Security, AI Security, Concepts I've Studied, even takeaways from Cybersec Books. Tl;dr I love studying 
